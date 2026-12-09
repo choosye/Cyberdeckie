@@ -1,0 +1,198 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "1759e758-0e60-4c69-9312-668bdf9dc87f")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 147.32 41.91)
+		(size 90.17 49.53)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4b667ac4-e56f-486b-a0d1-645643776e1d")
+		(property "Sheetname" "Raspberry Pi"
+			(at 147.32 41.1984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "cyberdeckie-rpi.kicad_sch"
+			(at 147.32 92.0246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Cyberdeckie"
+				(path "/1759e758-0e60-4c69-9312-668bdf9dc87f"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 45.72 41.91)
+		(size 90.17 49.53)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4eb7e461-0b26-4e8e-9bfb-4d6331c72038")
+		(property "Sheetname" "Power"
+			(at 45.72 41.1984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "cyberdeckie-power.kicad_sch"
+			(at 45.72 92.0246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Cyberdeckie"
+				(path "/1759e758-0e60-4c69-9312-668bdf9dc87f"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 45.72 100.33)
+		(size 90.17 49.53)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "55183d64-e744-4d8a-b1ee-88e0d9344780")
+		(property "Sheetname" "Keyboard"
+			(at 45.72 99.6184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "cyberdeckie-keyboard.kicad_sch"
+			(at 45.72 150.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Cyberdeckie"
+				(path "/1759e758-0e60-4c69-9312-668bdf9dc87f"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 147.32 100.33)
+		(size 90.17 49.53)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f20ec296-3fd2-4d8f-b47d-a599750809de")
+		(property "Sheetname" "Display"
+			(at 147.32 99.6184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "cyberdeckie-display.kicad_sch"
+			(at 147.32 150.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Cyberdeckie"
+				(path "/1759e758-0e60-4c69-9312-668bdf9dc87f"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
