@@ -3,9 +3,8 @@ Half Life Hack Club Week 5 - Cyberdeckie
 
 <img width="1200" height="1360" alt="cyberdeckie_mockup" src="https://github.com/user-attachments/assets/aaae39b8-8bc9-4540-aa0e-8ee3f4b06cdd" />
 
-
 ## What it is 
-A clamshell handheld Linux terminal built around a Raspberry Pi Zero 2 W, with a 3.5" screen, a 40-key keyboard and its own rechargeable battery. Made for Hack Club Half Life, Week 5. 
+A clamshell handheld Linux terminal built around a Raspberry Pi Zero 2 W, with a 3.5" screen, a 40-key keyboard and its own rechargeable battery. Made for Hack Club Half Life, Week 5 :)
 
 ## Features
 - Raspberry Pi Zero 2 W running Linux, mounted like a HAT on a 2×20 socket
@@ -19,6 +18,9 @@ A clamshell handheld Linux terminal built around a Raspberry Pi Zero 2 W, with a
 
 ## PCB
 <img width="741" height="536" alt="Screenshot 2026-11-14 at 12 39 57 AM" src="https://github.com/user-attachments/assets/d3b179cd-85ac-4ebe-9d6a-483ef232a0d9" />
+
+## CAD Enclosure
+<img width="2940" height="1512" alt="Cyberdeckie v2" src="https://github.com/user-attachments/assets/e16c796c-ff5e-4054-825b-4597fb4b7640" />
 
 ## How it works
 
