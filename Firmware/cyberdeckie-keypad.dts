@@ -1,0 +1,70 @@
+// Cyberdeckie 4x10 key matrix -> Linux keyboard (gpio-matrix-keypad driver)
+// Rows (inputs, pulled up):  ROW0..ROW3 = GPIO 5, 6, 13, 19
+// Cols (driven low to scan): COL0..COL9 = GPIO 4, 12, 16, 17, 20, 21, 22, 23, 26, 27
+// Diodes point from row to column (cathode on the column side), keys are active-low.
+// Row 0 = the row nearest the Pi header, col 0 = the J5 (left) end.
+//
+// Build:  dtc -@ -I dts -O dtb -o cyberdeckie-keypad.dtbo cyberdeckie-keypad.dts
+/dts-v1/;
+/plugin/;
+
+/ {
+	compatible = "brcm,bcm2835";
+
+	fragment@0 {
+		target-path = "/";
+		__overlay__ {
+			cyberdeckie_keypad: cyberdeckie-keypad {
+				compatible = "gpio-matrix-keypad";
+				/* flags 0x11 = GPIO_ACTIVE_LOW | GPIO_PULL_UP */
+				row-gpios = <&gpio 5 0x11 &gpio 6 0x11 &gpio 13 0x11 &gpio 19 0x11>;
+				/* flags 0x01 = GPIO_ACTIVE_LOW */
+				col-gpios = <&gpio 4 0x01 &gpio 12 0x01 &gpio 16 0x01 &gpio 17 0x01 &gpio 20 0x01 &gpio 21 0x01 &gpio 22 0x01 &gpio 23 0x01 &gpio 26 0x01 &gpio 27 0x01>;
+				debounce-delay-ms = <10>;
+				col-scan-delay-us = <10>;
+				linux,keymap = <
+					0x00000010	/* row 0 col 0: KEY_Q */
+					0x00010011	/* row 0 col 1: KEY_W */
+					0x00020012	/* row 0 col 2: KEY_E */
+					0x00030013	/* row 0 col 3: KEY_R */
+					0x00040014	/* row 0 col 4: KEY_T */
+					0x00050015	/* row 0 col 5: KEY_Y */
+					0x00060016	/* row 0 col 6: KEY_U */
+					0x00070017	/* row 0 col 7: KEY_I */
+					0x00080018	/* row 0 col 8: KEY_O */
+					0x00090019	/* row 0 col 9: KEY_P */
+					0x0100001e	/* row 1 col 0: KEY_A */
+					0x0101001f	/* row 1 col 1: KEY_S */
+					0x01020020	/* row 1 col 2: KEY_D */
+					0x01030021	/* row 1 col 3: KEY_F */
+					0x01040022	/* row 1 col 4: KEY_G */
+					0x01050023	/* row 1 col 5: KEY_H */
+					0x01060024	/* row 1 col 6: KEY_J */
+					0x01070025	/* row 1 col 7: KEY_K */
+					0x01080026	/* row 1 col 8: KEY_L */
+					0x0109000e	/* row 1 col 9: KEY_BACKSPACE */
+					0x0200002a	/* row 2 col 0: KEY_LEFTSHIFT */
+					0x0201002c	/* row 2 col 1: KEY_Z */
+					0x0202002d	/* row 2 col 2: KEY_X */
+					0x0203002e	/* row 2 col 3: KEY_C */
+					0x0204002f	/* row 2 col 4: KEY_V */
+					0x02050030	/* row 2 col 5: KEY_B */
+					0x02060031	/* row 2 col 6: KEY_N */
+					0x02070032	/* row 2 col 7: KEY_M */
+					0x02080034	/* row 2 col 8: KEY_DOT */
+					0x0209001c	/* row 2 col 9: KEY_ENTER */
+					0x0300001d	/* row 3 col 0: KEY_LEFTCTRL */
+					0x03010038	/* row 3 col 1: KEY_LEFTALT */
+					0x0302000f	/* row 3 col 2: KEY_TAB */
+					0x03030001	/* row 3 col 3: KEY_ESC */
+					0x03040039	/* row 3 col 4: KEY_SPACE */
+					0x03050039	/* row 3 col 5: KEY_SPACE */
+					0x030600b7	/* row 3 col 6: KEY_F13 */
+					0x03070033	/* row 3 col 7: KEY_COMMA */
+					0x0308000c	/* row 3 col 8: KEY_MINUS */
+					0x03090035	/* row 3 col 9: KEY_SLASH */
+				>;
+			};
+		};
+	};
+};
