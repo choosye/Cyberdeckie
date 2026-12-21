@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 2 | 46.75h | 11 |
+| Week 5 | Tier 2 | 40.75h | 11 |
 
 ## Contents
 
@@ -24,7 +24,7 @@
 8. [2026-11-13: 13/11: Last stretch! Finding and creating the BOM](#2026-11-13-1311-last-stretch-finding-and-creating-the-bom)
 9. [2026-11-13: Creating the Enclosure](#2026-11-13-creating-the-enclosure)
 10. [2026-12-19: Updating the enclosure](#2026-12-19-updating-the-enclosure)
-11. [2026-12-15: Started working on the PCB!](#2026-12-15-started-working-on-the-pcb)
+11. [2026-12-15: Updated CAD export for Printing Legion](#2026-12-15-updated-cad-export-for-printing-legion)
 
 ## Design
 
@@ -240,29 +240,14 @@ Lastly, I made the hinges to bring the tray and lid together! This one was made 
 ![Cyberdeckie v2 3](https://halflife.hackclub-assets.com/sessions/5P3Dphgp8XJhnIuD5gc00fblVm4s8Lon/ae9c709c07bbaf0cdf0b0bf6a6c6188d22e98eef5f35e75612f9d68cf9dd8a5a.png)
 Placed it nicely together and yay finally done!
 
-### 2026-12-15: Started working on the PCB!
+### 2026-12-15: Updated CAD export for Printing Legion
 
-**6.5h**
+**0.5h**
 
-Started working on the PCB! 
+Updated CAD export for Printing Legion
 
-![Screenshot 2026-12-19 at 3.22.42 PM](https://halflife.hackclub-assets.com/sessions/5P3Dphgp8XJhnIuD5gc00fblVm4s8Lon/51d774ae11d70a98141b1520fdb84dff693256444010fe6851630502e47af318.png)
-First off, I had to assign the footprints to the symbols which took arguably longer than I would have expected. Assigning the ones that were already in the default library was pretty easy, until I came to parts which I ordered on Aliexpress and actually I wasn't sure if the footprints would match, so I had to make a new footprint! 
+Needed to get a quote and realised that the PCB was included in the export (which I do not want!) and also needed parts to be printed separately. 
+That's when I found out how to save a body as a mesh and export them separately yay! 
 
-![Screenshot 2026-12-19 at 3.45.17 PM](https://halflife.hackclub-assets.com/sessions/5P3Dphgp8XJhnIuD5gc00fblVm4s8Lon/afe54025680107e4f092f61103da0fc25dafd2470b4e11fbe81cabaa8143d64f.png)
-![Screenshot 2026-12-20 at 6.33.06 AM](https://halflife.hackclub-assets.com/sessions/5P3Dphgp8XJhnIuD5gc00fblVm4s8Lon/90951f13c66fb33de022334fab32cd998b71aee27d57eb82b9797a42513d41dc.png)
-I'm really really thankful for the datasheets that were provided under the listing in Aliexpress because I wasn't actually expecting any... but luckily there was! So I could refer to it and design the footprint. Had to design 2; the buzzer and the button, which took quite long since I'm not very experienced with using the footprint editor and designing them. 
-
-![Screenshot 2026-12-20 at 6.35.40 AM](https://halflife.hackclub-assets.com/sessions/5P3Dphgp8XJhnIuD5gc00fblVm4s8Lon/d74cb34227bdf77a8274663b32a25aeb790cc3e85145e4408d816233380ecc7c.png)
-Finally, I could get started with the PCB layout!!! 
-
-![Screenshot 2026-12-20 at 6.40.29 AM](https://halflife.hackclub-assets.com/sessions/5P3Dphgp8XJhnIuD5gc00fblVm4s8Lon/3ecf68f2d51ee2ed0bb5bdee0773401257fb59f4ca30dd9a915100135d1ae1fb.png)
-I started with the LEDs, laying them out in a circle since that was how it was going to look like. Later on, I looked at the LEDs and felt that it looked kinda off and not as aesthetically pleasing as I thought it'd be lol so I experimented a lil and tilted each LED by 15' so they'd be facing the center and look more 'rounded'. Best decision ever! 
-
-![Screenshot 2026-12-20 at 7.08.37AM](https://halflife.hackclub-assets.com/sessions/5P3Dphgp8XJhnIuD5gc00fblVm4s8Lon/6c2ba720b6d08d3b8a9bb15d1694ab24dcb75b8e2b48171d2c768029e1b54d02.png)
-Finished laying out the LEDs and started placing their respective capacitors next to them! Also I was a lil clueless but when I was looking at videos I realised the LEDs were reverse mount haha and so I put them on the back of the PCB so that they would shine through as intended! 
-
-![Screenshot 2026-12-20 at 6.32.40PM](https://halflife.hackclub-assets.com/sessions/5P3Dphgp8XJhnIuD5gc00fblVm4s8Lon/262c3586389368f4b66a273f904b8cc02367a8c6c584da4c23f1a1ba5d82d907.png)
-Whoops realised that I wouldn't be able to put a full circle of LEDs since the xiao and button would be blocking them! So I went back to the schematic and deleted 3 LEDs so that the components would fit. 
-
-End of session :)
+![Screenshot 2026-12-21 at 11.43.27 AM](https://halflife.hackclub-assets.com/sessions/5P3Dphgp8XJhnIuD5gc00fblVm4s8Lon/4f87e29b73b6b51c55e6f6cd3365094627dad36e5a7d253ee9120761f2e24ac0.png)
+![Screenshot 2026-12-21 at 11.44.08 AM](https://halflife.hackclub-assets.com/sessions/5P3Dphgp8XJhnIuD5gc00fblVm4s8Lon/cd681cadb16624bc4570501c010798406bbba0a2394a595c12a1e14feac6208b.png)
