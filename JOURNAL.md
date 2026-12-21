@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 2 | 40.75h | 11 |
+| Week 5 | Tier 2 | 40.55h | 11 |
 
 ## Contents
 
@@ -242,7 +242,7 @@ Placed it nicely together and yay finally done!
 
 ### 2026-12-15: Updated CAD export for Printing Legion
 
-**0.5h**
+**0.3h**
 
 Updated CAD export for Printing Legion
 
